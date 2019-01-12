@@ -19,5 +19,4 @@ the XOR operation**.
 
 
 ### properties of XOR
-* <script type="text/javascript"
-  src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+* $\wedge$ sfs
