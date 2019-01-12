@@ -19,7 +19,7 @@ the XOR operation**.
 
 
 ### properties of XOR
-* `0 ^ 0 = 0;` `1 ^ 0 = 1;` `0 ^ 1 = 1;` `1 ^ 1 = 0`
+- [x] `0 ^ 0 = 0;` `1 ^ 0 = 1;` `0 ^ 1 = 1;` `1 ^ 1 = 0`
 - [x] You can apply XOR in any order: `a ^ (b ^ c) = (a ^ b) ^ c`
 - [x] You can flip the operands around: `a ^ b = b ^ a`
 - [x] Any bit XOR itself is `0`: `a ^ a = 0`. If `a` is `0`, then it’s `0 ^ 0 = 0`; if `a` is `1`, then it’s `1 ^ 1 = 0`.
