@@ -27,7 +27,7 @@ many time padding: same key is used to encrypt multiple messages
 => how analog signature is different from digital signature??
 * In physical world you write the same signature all the time in all the doc
 * In digital world, this can't simply work. So in digital world, its not possible to have the same signature for all docs that I want to sign
-* Just to give you a hint, by making digital signature be a function of the content being signed. so the attacker can't simply copy the signature of one doc to anther because the content doesn't match
+* Just to give you a hint, by **making digital signature be a function of the content being signed. so the attacker can't simply copy the signature of one doc to anther because the content doesn't match**
 
 
 ### Anonynous communication
