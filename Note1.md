@@ -1,7 +1,7 @@
 web traffic are protected using https(SSL/TLS)  => no eavesdropping and no tampering
 
 secure socket layer (SSL) /TLS
-=> 1. handsharek --> establish a shared secret key using public-key encryption
+=> 1. handshake  --> establish a shared secret key using public-key encryption
 => 2. transmit data using the shared secret key
 
 
@@ -18,7 +18,8 @@ sym. encryption technique
 Symmetric key ( one time key and many time key)
 
 one time padding : single use key: every key is used to encrypt only one message
-many time padding: same key is used to ecrypt mulitple messasges
+many time padding: same key is used to encrypt multiple messages
+
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
