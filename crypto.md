@@ -77,10 +77,13 @@ ciphertexts are bit strings of the same length**:fire::sparkling_heart:; that is
 * For a key ![eqn5](crypto_figs/eqn5.gif) and a message ![eqn6](crypto_figs/eqn6.gif) the encryption function is defined as ![eqn7](crypto_figs/eqn7.gif)
 * For a key ![eqn5](crypto_figs/eqn5.gif)and ciphertext ![eqn8](crypto_figs/eqn8.gif), the decryption function is defined as ![eqn9](crypto_figs/eqn9.gif)
 * exclusive-OR supports ![eqn10](crypto_figs/eqn10.gif)
-* **what is a cipher?**
+
+### **what is a cipher?**
 * a cipher is define over a triplet (K,M,C) where K key space (set of all possible keys), M message space and C cipher space
-* a cipher is a pair of "**efficient**" algorithm (E,D) where ![eqn4](crypto_figs/eqn11.gif) and this algorithm should satisfy correctness property ![eqn4](crypto_figs/corr.gif)
-* "efficient" means the algo runs in the polynomial time or runs within a certain period of time
-* Note: **Algo E is often a randomized algorithm**. what does that mean is, as you are encrypting msg, algo E is going to generate random bits for itself  and is going to use those random bits for encrypting bits that are given to it
-* Decryption algo is always deterministic. Given the key and ciphertext, output is always the same, doesn't depend on any randomness thats used by the Algo.
-* lkjalkj
+* a cipher is a pair of "**efficient**" algorithm (E,D) where ![eqn4](crypto_figs/eqn11.gif) and this algorithm should satisfy **correctness property** :cupid: ![eqn4](crypto_figs/corr.gif)
+
+* _"efficient" means the algo runs in the polynomial time or runs within a certain period of time_
+
+* Note: **Algo E is often a randomized algorithm** :punch: :sparkling_heart:. what does that mean is, **as you are encrypting msg, algo E is going to generate random bits for itself  and is going to use those random bits for encrypting bits that are given to it**
+
+* _**Decryption algo is always deterministic**_ :fire:. Given the key and ciphertext, output is always the same, doesn't depend on any randomness thats used by the Algo.
