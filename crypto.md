@@ -87,3 +87,11 @@ ciphertexts are bit strings of the same length**:fire::sparkling_heart:; that is
 * Note: **Algo E is often a randomized algorithm** :punch: :sparkling_heart:. what does that mean is, **as you are encrypting msg, algo E is going to generate random bits for itself  and is going to use those random bits for encrypting bits that are given to it**
 
 * _**Decryption algo is always deterministic**_ :fire:. Given the key and ciphertext, output is always the same, doesn't depend on any randomness thats used by the Algo.
+
+
+* You are given a message (m) and its OTP (one time padding) encryption (c). Can you compute the OTP key from m an c?
+
+* OTP is very difficult to implement- long keys (as long as plaintext)
+  - alic has to send the key  securely that is as long as message before she actually sends the message to bob.
+
+* Is the OTP a good cipher? what is a good cipher?
