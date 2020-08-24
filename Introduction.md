@@ -17,12 +17,36 @@
 security of the encryption scheme must depend only on the secrecy of the key **K<sub>e</sub>**, and not on the secrecy of the algorithm.
 
 
+
 ### Authentication
 ![Authentication](pictures/fig1.png)
 
+* Alice and Bob have another problem in Figure 2.1 i.e. **Eve could change the message in some way**
+
+* Consider the point in the process where Bob has just received a message. **Why should Bob believe the message came from Alice?**.  If he doesn’t know who sent the message, **then the message is pretty useless**.
 
 
+* **To resolve this problem, we introduce authentication**.
 
+* **Like encryption, authentication uses a secret key that Alice and Bob both know**
+
+* We’ll call the authentication key **K<sub>a</sub>** to distinguish it from the encryption key **K<sub>e</sub>**
+
+* Figure 2.4 shows the process of authenticating a message m.
+
+* When Alice sends the message m, she computes a **message authentication code**, or **MAC**.
+
+* Alice computes the MAC `a` as **a := h(K<sub>a</sub>, m)**, where `h` is the **MAC function** and **K<sub>a</sub>** is the
+authentication key. Alice now sends both `m` and `a` to Bob.
+
+*  When Bob receives `m` and `a`, he recomputes what `a` should have been, using the key **K<sub>a</sub>,** and checks
+that the `a` he receives is correct
+
+* If Eve simply replaces `m` with **m<sup>'</sup>**, Bob will still compute **h(K<sub>a</sub>, m<sup>'</sup>)** and compare it to `a`.
+
+* **But a good MAC function will not give the same result for two different messages**, so Bob will recognize that the message is not correct.
+
+* **Even Eve does not know the authentication key, she can record messages and their MACs, and then replay them by sending them to Bob at any later time.**  what is the sol??
 
 
 ### Exclusive or
