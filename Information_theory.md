@@ -12,4 +12,9 @@ Pr[ E(k,m0)=c ] = Pr[ E(k,m1)=c ] where k ⟵ K
 
 
 ### Lemma: OTP has perfect secrecy:
-![eqn6](pictures/OTP.png) 
+![eqn6](pictures/OTP.png)
+
+
+* **OTP has perfect secrecy. i.e.  for a OTP there is no CT only attack**
+
+* The bad news is: key-len >= msg-len

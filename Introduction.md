@@ -1,3 +1,30 @@
+### Introduction to cryptography
+![pointer](pictures/fig0.png)
+* **Encryption is the original goal of cryptography.** :broken_heart: The generic setting is shown in Figure 2.1
+
+* **How can Alice and Bob communicate without Eve learning everything?**
+
+
+* To prevent Eve from understanding the conversation that Alice and Bob are having, **they use encryption as shown in Figure 2.2.**
+
+* Alice and Bob first agree on a secret key **K<sub>e</sub>**. They have to do this via some communication channel that Eve cannot eavesdrop on
+
+
+![pointer](pictures/general.png)
+
+### Kerckhoffs’ Principle
+*  **An important rule is Kerckhoffs’ principle:** the
+security of the encryption scheme must depend only on the secrecy of the key **K<sub>e</sub>**, and not on the secrecy of the algorithm.
+
+
+### Authentication
+![Authentication](pictures/fig1.png)
+
+
+
+
+
+
 ### Exclusive or
 * Exclusive or, often called ”XOR”, is a Boolean binary operator that is
 true when either the first input or the second input, but not both, are
