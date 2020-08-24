@@ -48,6 +48,21 @@ that the `a` he receives is correct
 
 * **Even Eve does not know the authentication key, she can record messages and their MACs, and then replay them by sending them to Bob at any later time.**  what is the sol??
 
+* **Eve can still delete messages that Alice sends. She can also repeat old messages or change the message order**
+
+* **Therefore, authentication is almost always combined with a numbering scheme to number the messages sequentially**
+
+* :fire: **Encrypting a message doesn’t stop manipulation of its contents, and authenticating a message doesn’t keep the message secret.** :punch: :punch:
+
+
+### Public-Key Encryption
+* The problem of distributing and managing keys is one of the really difficult parts of cryptography
+
+* If Alice and Bob are part of a group of 20 friends that like to communicate with each other, then each member of the group would have to exchange a total of 19 keys. **What is the total number of the keys that the group has to handle?**
+
+* **Establishing cryptographic keys is an age-old problem, and one important contribution to the solution is _public-key cryptography_**.
+
+![publickey](pictures/fig2.png)
 
 ### Exclusive or
 * Exclusive or, often called ”XOR”, is a Boolean binary operator that is
