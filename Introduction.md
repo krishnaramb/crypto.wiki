@@ -62,12 +62,50 @@ that the `a` he receives is correct
 
 * **Establishing cryptographic keys is an age-old problem, and one important contribution to the solution is _public-key cryptography_**.
 
+
+* We left Eve out of this diagram; from now on, just assume that all communications are always accessible to an enemy like Eve
+
+* This is the significant idea behind publickey cryptography—**the key to encrypt a message is different from the key to decrypt that message**
+
 ![publickey](pictures/fig2.png)
+
+* To set things up, Bob first generates a pair of keys (**S<sub>Bob</sub>**, **P<sub>Bob</sub>**) using a special algorithm.
+
+* The two keys are the secret key **S<sub>Bob</sub>** and the public key **P<sub>Bob</sub>**. Bob
+* He  then publishes **P<sub>Bob</sub>** as his public key. This act makes Bob’s public key **P<sub>Bob</sub>** universally accessible to everyone, including both Alice and Eve
+
+
+* Alice encrypts the message `m` with the public key **P<sub>Bob</sub>** to get the ciphertext `c`, and sends `c` to Bob. Bob uses his secret key **S<sub>Bob</sub>**  and the decryption algorithm to decrypt the message and get the message `m`.
+
+* **D(S<sub>Bob</sub>*, E(P<sub>Bob</sub>, m)) = m** must hold for all possible messages **m**
+
+* Not only are the two keys that Alice and Bob use different, but the encryption and decryption algorithms can also be very different
+
+* All public-key encryption schemes depend heavily on mathematics- it should not be possible to compute the secret key form corresponding public key
+
+* This type of encryption is called asymmetric-key encryption, or publickey encryption, as opposed to the symmetric-key encryption or secret-key
+encryption.
+
+* **Public-key cryptography makes the problem of distributing keys a lot simpler.**
+
+* Now Bob only has to distribute a single public key that everybody can use. Alice publishes her public key in the same way, and now Alice and Bob can communicate securely
+
+
+* _**So why do we bother with secret-key encryption if public-key encryption
+is so much easier**_  
+
+* **Because public-key encryption is much less efficient, by several orders of magnitude.** :broken_heart: :sparkling_heart: :four_leaf_clover: _Using it for everything is simply too expensive_ :punch:
+
+
+* **In practical systems that use public-key cryptography, you almost always see
+a mixture of public-key and secret-key algorithms.** :cupid::hibiscus:
+
+* **The public-key algorithms are used to establish a secret key, which in turn is used to encrypt the actual data**.:sparkling_heart: _**This combines the flexibility of public-key cryptography with the efficiency of symmetric-key cryptography.**_
 
 ### Exclusive or
 * Exclusive or, often called ”XOR”, is a Boolean binary operator that is
 true when either the first input or the second input, but not both, are
-true. (**different chha bhane true hunchha** :sparkling_heart:)
+true. (**different chha bhane true hunchha** :sparkling_heart:).
 
 * Another way to think of **XOR** is as something called a ”**programmable
 inverter”**: one input bit decides whether to invert the other input bit, or
