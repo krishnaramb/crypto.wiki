@@ -13,8 +13,7 @@
 ![pointer](pictures/general.png)
 
 ### Kerckhoffs’ Principle
-*  **An important rule is Kerckhoffs’ principle:** the
-security of the encryption scheme must depend only on the secrecy of the key **K<sub>e</sub>**, and not on the secrecy of the algorithm.
+*  _**An important rule is Kerckhoffs’ principle:**_ **the security of the encryption scheme must depend only on the secrecy of the key K<sub>e</sub>, and not on the secrecy of the algorithm.** :punch: :punch:
 
 
 
@@ -34,15 +33,15 @@ security of the encryption scheme must depend only on the secrecy of the key **K
 
 * Figure 2.4 shows the process of authenticating a message m.
 
-* When Alice sends the message m, she computes a **message authentication code**, or **MAC**.
+![Authentication](pictures/fig4.png)
 
-* Alice computes the MAC `a` as **a := h(K<sub>a</sub>, m)**, where `h` is the **MAC function** and **K<sub>a</sub>** is the
-authentication key. Alice now sends both `m` and `a` to Bob.
+* When Alice sends the message **m**, she computes a **message authentication code**, or **MAC**.
 
-*  When Bob receives `m` and `a`, he recomputes what `a` should have been, using the key **K<sub>a</sub>,** and checks
-that the `a` he receives is correct
+* Alice computes the MAC **a** as **a := h(K<sub>a</sub>, m)**, where **h** is the **MAC function** and **K<sub>a</sub>** is the authentication key. Alice now sends both **m** and **a** to Bob.
 
-* If Eve simply replaces `m` with **m<sup>'</sup>**, Bob will still compute **h(K<sub>a</sub>, m<sup>'</sup>)** and compare it to `a`.
+*  When Bob receives **m** and **a**, he recomputes what **a** should have been, using the key **K<sub>a</sub>,** and checks that the **a** he receives is correct
+
+* If Eve simply replaces **m** with **m<sup>'</sup>**, Bob will still compute **h(K<sub>a</sub>, m<sup>'</sup>)** and compare it to **a**.
 
 * **But a good MAC function will not give the same result for two different messages**, so Bob will recognize that the message is not correct.
 
@@ -123,7 +122,7 @@ a mixture of public-key and secret-key algorithms.** :cupid::hibiscus:
 
 
 
-### PKI
+### PKI (Public Key infrastructure)
 * **Public-key cryptography makes key management simpler, but Alice still as to find Bob’s public key**.
 
 * _**How can she be sure it is Bob’s key, and not somebody else’s?**_ :hibiscus: :four_leaf_clover: Maybe Eve created a key pair and published the key while impersonating Bob
