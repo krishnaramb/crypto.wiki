@@ -117,6 +117,43 @@ a mixture of public-key and secret-key algorithms.** :cupid::hibiscus:
 
 * _**The signature works just like a MAC, except that Bob can verify it with the public key, whereas the secret key is required to create a new signature**_ :punch::punch:
 
+* **Bob only needs to have _Alice’s public key_ to verify that the message came from Alice.**
+
+* Interestingly enough, anybody else can get Alice’s public key and verify that the message came from Alice. This is why we generally call **s** a digital signature.
+
+
+
+### PKI
+* **Public-key cryptography makes key management simpler, but Alice still as to find Bob’s public key**.
+
+* _**How can she be sure it is Bob’s key, and not somebody else’s?**_ :hibiscus: :four_leaf_clover: Maybe Eve created a key pair and published the key while impersonating Bob
+
+* The general solution is to use a **PKI, or p_ublic key infrastructure_.**
+
+* **The main idea is to have a central authority called the _certificate authority_, or CA.** :revolving_hearts: :sparkling_heart: :cupid:
+
+
+*  Each user takes his public key to the **CA** and identifies himself to the CA.
+
+*  **The CA then signs the user’s public key using a digital signature.**
+
+* The signed message, or certificate, states: "I, the CA, have verified that public key **P<sub>Bob</sub>** belongs to Bob".
+
+* The certificate will often include an expiration date and other useful information
+
+* Using certificates, it is much easier for Alice to find Bob’s key. We will assume that Alice has the CA’s public key, and has verified that this is the correct key.
+
+* Alice can now retrieve Bob’s key from a database, or Bob can e-mail his key to Alice. **Alice can verify the certificate on the key, using the CA’s public key that she already has**. _**This certificate ensures that she has the correct key to communicate with Bob**_.
+
+* **In a PKI, each participant only has to have the CA certify his public key, and know the CA’s public key so that he can verify the certificates of other participants**. :punch: :punch:
+
+* For practical reasons, **a PKI is often set up with multiple levels of CAs.**
+
+* _**There is a top-level CA, called the root,:punch: which issues certificates on the keys of lower level CAs, which in turn certify the user keys.**_ :hibiscus:
+
+* The system still behaves in the same way, but now Alice has to check two certificates to verify Bob’s key
+
+
 ### Exclusive or
 * Exclusive or, often called ”XOR”, is a Boolean binary operator that is
 true when either the first input or the second input, but not both, are
