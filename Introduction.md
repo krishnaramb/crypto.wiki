@@ -153,7 +153,26 @@ a mixture of public-key and secret-key algorithms.** :cupid::hibiscus:
 
 * The system still behaves in the same way, but now Alice has to check two certificates to verify Bob’s key
 
+### Attacks
 
+#### Birthday Attacks:
+
+* **Birthday Paradox:** _If you have 23 people in a room, the chance that two of them will have the same birthday exceeds 50%_
+
+* _**Birthday attack is an attack that depends on the fact that duplicate values, also called collisions, appear much faster than you would expect**_
+
+
+* Suppose a system for secure financial transactions uses a fresh 64-bit authentication key for each transaction. (For simplicity, we assume that no encryption is used.)
+
+* There are **2<sup>64</sup>** (=18 · 1018, or eighteen billion billion) possible key values, **so this should be quite difficult to break, right?** _**Wrong!**_ :punch: :punch:
+
+* After seeing about **2<sup>32</sup>** (=4 · 109, or four billion) transactions, the attacker can expect that two transactions use the same key
+
+* _**In general, if an element can take on N different values, then you can expect the first collision after choosing about √N random elements**_
+
+* Most of the time we talk about n-bit values. As there are 2<sup>n</sup> possible values, you need almost **√(2<sup>n</sup>) = 2<sup>n/2</sup>** elements in the set before you expect a collision.
+
+* _**We will often talk about this as the 2<sup>n/2</sup> bound, or the birthday bound.**_ :revolving_hearts:
 ### Exclusive or
 * Exclusive or, often called ”XOR”, is a Boolean binary operator that is
 true when either the first input or the second input, but not both, are
