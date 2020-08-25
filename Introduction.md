@@ -102,6 +102,21 @@ a mixture of public-key and secret-key algorithms.** :cupid::hibiscus:
 
 * **The public-key algorithms are used to establish a secret key, which in turn is used to encrypt the actual data**.:sparkling_heart: _**This combines the flexibility of public-key cryptography with the efficiency of symmetric-key cryptography.**_
 
+
+### Digital Signatures
+
+* **Digital signatures are the public-key equivalent of message authentication codes** :hibiscus: :four_leaf_clover::broken_heart:
+![publickey](pictures/fig5.png)
+
+* _**This time, it is Alice who uses a key generation algorithm to generate a key pair**_ (**S<sub>Alice</sub>**, **P<sub>Alice</sub>**) _**and publishes her public key**_ **P<sub>Alice</sub>**. :fire::boom:
+
+
+* When she wants to send a signed message **m** to Bob, she computes a signature **s := σ(S<sub>Alice</sub>, m)** and sends **m** and **s** to Bob.
+
+* Bob uses a verification algorithm **v(P<sub>Alice</sub>, m, s)** that _**uses Alice’s public key**_ :cupid: to verify the signature
+
+* _**The signature works just like a MAC, except that Bob can verify it with the public key, whereas the secret key is required to create a new signature**_ :punch::punch:
+
 ### Exclusive or
 * Exclusive or, often called ”XOR”, is a Boolean binary operator that is
 true when either the first input or the second input, but not both, are
