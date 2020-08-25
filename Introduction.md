@@ -70,13 +70,14 @@
 
 * To set things up, Bob first generates a pair of keys (**S<sub>Bob</sub>**, **P<sub>Bob</sub>**) using a special algorithm.
 
-* The two keys are the secret key **S<sub>Bob</sub>** and the public key **P<sub>Bob</sub>**. Bob
-* He  then publishes **P<sub>Bob</sub>** as his public key. This act makes Bob’s public key **P<sub>Bob</sub>** universally accessible to everyone, including both Alice and Eve
+* The two keys are the **secret key** **S<sub>Bob</sub>** and the **public key** **P<sub>Bob</sub>**.
+
+* Bob  then publishes **P<sub>Bob</sub>** as his public key. This act makes Bob’s public key **P<sub>Bob</sub>** universally accessible to everyone, including both Alice and Eve
 
 
-* Alice encrypts the message `m` with the public key **P<sub>Bob</sub>** to get the ciphertext `c`, and sends `c` to Bob. Bob uses his secret key **S<sub>Bob</sub>**  and the decryption algorithm to decrypt the message and get the message `m`.
+* Alice encrypts the message **m** with the public key **P<sub>Bob</sub>** to get the ciphertext **c**, and sends **c** to Bob. Bob uses his secret key **S<sub>Bob</sub>**  and the decryption algorithm to decrypt the message and get the message **m**.
 
-* **D(S<sub>Bob</sub>*, E(P<sub>Bob</sub>, m)) = m** must hold for all possible messages **m**
+* **D(S<sub>Bob</sub>, E(P<sub>Bob</sub>, m)) = m** must hold for all possible messages **m**
 
 * Not only are the two keys that Alice and Bob use different, but the encryption and decryption algorithms can also be very different
 
