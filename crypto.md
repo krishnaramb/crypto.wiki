@@ -72,10 +72,9 @@ space**). With this notation, we can write:
 
 
 ### One time padding:
-* A one-time pad is a Shannon cipher ![eqn2](crypto_figs/eqn2.gif), **where the keys, messages, and
-ciphertexts are bit strings of the same length**:fire::sparkling_heart:; that is,![eqn3](crypto_figs/eqn3.gif) is defined over (K,M, C), where ![eqn4](crypto_figs/eqn4.gif) for some fixed parameter L.
-* For a key ![eqn5](crypto_figs/eqn5.gif) and a message ![eqn6](crypto_figs/eqn6.gif) the encryption function is defined as ![eqn7](crypto_figs/eqn7.gif)
-* For a key ![eqn5](crypto_figs/eqn5.gif)and ciphertext ![eqn8](crypto_figs/eqn8.gif), the decryption function is defined as ![eqn9](crypto_figs/eqn9.gif)
+* A one-time pad is a Shannon cipher **ε = (E,D)** ![eqn2](crypto_figs/eqn2.gif), **where the keys, messages, and ciphertexts are bit strings of the same length**:fire::sparkling_heart:; that is , **ε** ![eqn3](crypto_figs/eqn3.gif) is defined over **(K,M, C)**, where **K := M := C := {0,1}<sup>L</sup>** ![eqn4](crypto_figs/eqn4.gif) for some fixed parameter L.
+* For a key **k ∈ {0,1}<sup>L</sup>** ![eqn5](crypto_figs/eqn5.gif) and a message **m ∈ {0,1}<sup>L</sup>** ![eqn6](crypto_figs/eqn6.gif) the encryption function is defined as **E(k,m) := k ⊕ m** ![eqn7](crypto_figs/eqn7.gif)
+* For a key **k ∈ {0,1}<sup>L</sup>** ![eqn5](crypto_figs/eqn5.gif)and ciphertext **c ∈ {0,1}<sup>L</sup>** ![eqn8](crypto_figs/eqn8.gif), the decryption function is defined as **D(k,c) := k ⊕ c** ![eqn9](crypto_figs/eqn9.gif)
 * exclusive-OR supports ![eqn10](crypto_figs/eqn10.gif)
 
 ### **what is a cipher?**
