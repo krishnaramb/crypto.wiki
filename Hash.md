@@ -32,3 +32,37 @@
 * Considers a family **H: Keys × D → R** of functions, meaning for each **K ∈ Keys** we have a function **H<sub>K</sub> : D → R** `{K is fixed here}` defined by **H<sub>k</sub>(x) = H(K, x)**
 
 ### Keyless Hash function
+* we say that H:Keys × D → R is keyless if keys = {}
+
+
+
+* Hash functions have many applications in cryptography. They make a great
+glue between different parts of a cryptographic system.
+
+
+* Hash functions can be used in cryptographic pseudorandom number generators to generate several keys from a single shared secret.
+
+*  **And they have a one-way property that isolates different parts of a system, ensuring that even if an attacker learns one value, she doesn’t learn the others**.:hibiscus:
+
+
+
+### Security of Hash functions
+* There are several requirements for a hash function
+
+  - **The simplest one is that it must be a one-way function**:fire:: given a message m it is easy to compute h(m), but given a value x it is not possible to find an m such that h(m) = x
+
+  - **The other properties that a hash function is- collison resistace**
+
+* Of course, every hash function has an infinite number of these collisions. (There are an infinite number of possible input values, and only a finite number of possible output values.)
+
+* **Thus, a hash function is never collision-free.**:punch: _**The collision resistance requirement merely states that, although collisions exist, they cannot be found**_. :revolving_hearts:
+
+* Collision resistance is the property that makes hash functions suitable for
+use in signature schemes.
+
+* **Definition 1:** _The ideal hash function behaves like a random mapping from all possible input values to the set of all possible output value_
+
+* **Definition 2:** _An attack on a hash function is a non-generic method of distinguishing the hash function from an ideal hash function._
+
+
+* **One generic attack on a hash function is the birthday attack, which generates collisions. For a hash function with an n-bit output, this requires about 2<sup>n/2</sup> steps**.
